@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Hope School System - Management App</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <h1>The Hope School System</h1>
+      <p>Palosa Sar, Karak</p>
+      <nav id="nav"></nav>
+    </aside>
+    <main>
+      <header class="topbar">
+        <h2 id="pageTitle">Dashboard</h2>
+        <div class="topbar-actions">
+          <button data-action="backup">Backup JSON</button>
+          <label class="btn-like">Restore JSON <input id="restoreInput" type="file" accept="application/json" hidden /></label>
+        </div>
+      </header>
+      <section id="content"></section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
